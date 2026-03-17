@@ -1,0 +1,42 @@
+{
+  "claims": {
+    "company_name": "Stripe",
+    "founded_year": "2010",
+    "employees": "13000",
+    "company_location": "San Francisco, California",
+    "product_description": "Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue models \u2013 from your first transaction to your billionth.",
+    "industry": "Business Services & Supplies",
+    "technology": [
+      "Payments",
+      "Terminal",
+      "Connect",
+      "Radar",
+      "Stripe Sigma"
+    ]
+  },
+  "verification": {
+    "employee_verification": "Not Verified",
+    "domain_creation_date": "1995-09-12 04:00:00+00:00",
+    "media_mentions": "Unknown",
+    "verification_score": 20.0
+  },
+  "innovation": {
+    "technology": [
+      "Payments",
+      "Terminal",
+      "Connect",
+      "Radar",
+      "Stripe Sigma"
+    ],
+    "innovation_stage": "Prototype",
+    "enterprise_relevance": "Business Services & Supplies",
+    "compatibility_score": 34.63
+  },
+  "cyber_hygiene": {
+    "ssl_status": "Valid",
+    "domain_age": "Unknown",
+    "exposed_files": "None",
+    "security_risk": "Low"
+  },
+  "trust_score": 48
+}
